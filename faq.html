@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FAQ &amp; Reviews | Marlowby</title>
+  <meta name="description" content="Ask Marlowby a question or share your feedback." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Gloock&family=Newsreader:opsz,wght@6..72,400;6..72,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="site-nav">
+    <a class="logo" href="index.html" aria-label="Marlowby home">MARL<svg class="logo__pin" viewBox="0 0 24 30" aria-hidden="true"><path d="M12 0C5.4 0 0 5.2 0 11.7 0 20 12 30 12 30s12-10 12-18.3C24 5.2 18.6 0 12 0Zm0 16.5a4.8 4.8 0 1 1 0-9.6 4.8 4.8 0 0 1 0 9.6Z"/></svg>WBY</a>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="packages.html">Packages</a>
+      <a href="faq.html" aria-current="page">FAQ &amp; Reviews</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Questions -->
+    <section class="band band--red">
+      <div class="wrap split">
+        <form class="form" data-clear-form data-success="Thanks! We’ll answer you soon." novalidate>
+          <div class="field"><label for="faq-name">Your name</label><input id="faq-name" name="name" type="text" autocomplete="name" /></div>
+          <div class="field"><label for="faq-email">Email address</label><input id="faq-email" name="email" type="email" autocomplete="email" /></div>
+          <div class="field"><label for="faq-inquiry">Inquiry</label><input id="faq-inquiry" name="inquiry" type="text" /></div>
+          <div class="field"><label for="faq-details">Details</label><textarea id="faq-details" name="details" rows="4"></textarea></div>
+          <button type="submit" class="btn btn--pill btn--block">Submit</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+
+        <div class="split__text">
+          <h1>Have any Questions?</h1>
+          <p>Leave your inquiry and we will answer!</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Feedback -->
+    <section class="feedback">
+      <form class="feedback__form" data-clear-form data-success="Thank you for your feedback!" novalidate>
+        <h2>Share your feedback</h2>
+
+        <div class="stars" role="radiogroup" aria-label="Rate your experience">
+          <button type="button" class="star" role="radio" aria-checked="false" aria-label="1 star"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg></button>
+          <button type="button" class="star" role="radio" aria-checked="false" aria-label="2 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg></button>
+          <button type="button" class="star" role="radio" aria-checked="false" aria-label="3 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg></button>
+          <button type="button" class="star" role="radio" aria-checked="false" aria-label="4 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg></button>
+          <button type="button" class="star" role="radio" aria-checked="false" aria-label="5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg></button>
+        </div>
+
+        <label for="feedback-text" class="feedback__label">We appreciate your feedback. Please share your experience.</label>
+        <textarea id="feedback-text" name="feedback" rows="5"></textarea>
+        <button type="submit" class="btn btn--pill btn--red btn--block">Submit</button>
+        <p class="form-status form-status--dark" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <a class="logo logo--footer" href="index.html" aria-label="Marlowby home">MARL<svg class="logo__pin" viewBox="0 0 24 30" aria-hidden="true"><path d="M12 0C5.4 0 0 5.2 0 11.7 0 20 12 30 12 30s12-10 12-18.3C24 5.2 18.6 0 12 0Zm0 16.5a4.8 4.8 0 1 1 0-9.6 4.8 4.8 0 0 1 0 9.6Z"/></svg>WBY</a>
+      <address>
+        <strong>Marlowby</strong>
+        <span>1500 S Main St, Crown Point, IN 46307</span>
+        <span>Email: <a href="mailto:marlowby@gmail.com">marlowby@gmail.com</a></span>
+      </address>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
