@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Marlowby | Explore Your City, One Box at a Time</title>
+  <meta name="description" content="Marlowby is a monthly subscription box that brings global flavors right to your door." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Gloock&family=Newsreader:opsz,wght@6..72,400;6..72,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="site-nav">
+    <a class="logo" href="index.html" aria-label="Marlowby home">MARL<svg class="logo__pin" viewBox="0 0 24 30" aria-hidden="true"><path d="M12 0C5.4 0 0 5.2 0 11.7 0 20 12 30 12 30s12-10 12-18.3C24 5.2 18.6 0 12 0Zm0 16.5a4.8 4.8 0 1 1 0-9.6 4.8 4.8 0 0 1 0 9.6Z"/></svg>WBY</a>
+    <nav aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="packages.html">Packages</a>
+      <a href="faq.html">FAQ &amp; Reviews</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero__inner">
+        <h1>Explore Your City,<br />One Box at a Time</h1>
+        <p>Marlowby is a monthly subscription box that brings global flavors right to your door. Each month, we partner with locals to curate hard-to-find snacks, neighborhood staples, and the artisan stories behind them.</p>
+        <a href="packages.html" class="btn btn--pill btn--outlined">SUBSCRIBE NOW</a>
+      </div>
+    </section>
+
+    <!-- Mission -->
+    <section class="band band--red">
+      <div class="wrap">
+        <h2 class="band__title">Our Mission</h2>
+        <p class="justify">Marlowby’s mission is to bring communities closer by connecting neighbors with local hidden gems, family-owned shops, and cultural small businesses. We spotlight the diverse traditions, stories, and flavors right in your backyard that make a community feel like home.</p>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="band band--red band--divided">
+      <div class="wrap">
+        <h2 class="band__title band__title--sm">How Marlowby Works</h2>
+        <ol class="steps">
+          <li><strong>Choose Your Plan:</strong> Select the subscription tier that fits your style and budget.</li>
+          <li><strong>Discover a New City:</strong> Every month, we spotlight a new destination and hand-pick items inspired by its local culture.</li>
+          <li><strong>Unbox at Home:</strong> Your curated box is tailored to your plan and delivered straight to your door.</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Upcoming city -->
+    <section class="upcoming">
+      <div class="wrap">
+        <h2 class="upcoming__title">Upcoming City</h2>
+        <div class="upcoming__grid">
+          <img src="https://images.pexels.com/photos/4538272/pexels-photo-4538272.jpeg?auto=compress&cs=tinysrgb&w=1200"
+               alt="Bright Chicago gallery space with framed art, cream sofas and large windows" />
+          <div class="upcoming__text">
+            <h3>Chicago, Illinois</h3>
+            <p>Explore Chicago’s favorite hometown goods, neighborhood businesses, and local culture</p>
+            <a href="cities.html" class="btn btn--pill btn--outlined">VIEW OTHER CITIES</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stay up to date -->
+    <section class="band band--red contact">
+      <div class="wrap contact__grid">
+        <div class="contact__intro">
+          <h2>Stay Up to Date!</h2>
+          <p>Be the first to know about new destinations, and new Marlowby updates</p>
+        </div>
+
+        <form class="form" data-clear-form data-success="Thanks! We’ll keep you posted." novalidate>
+          <div class="field"><label for="home-name">Your name</label><input id="home-name" name="name" type="text" autocomplete="name" /></div>
+          <div class="field"><label for="home-email">Email address</label><input id="home-email" name="email" type="email" autocomplete="email" /></div>
+          <div class="field"><label for="home-inquiry">Inquiry</label><input id="home-inquiry" name="inquiry" type="text" /></div>
+          <div class="field"><label for="home-details">Details</label><textarea id="home-details" name="details" rows="3"></textarea></div>
+          <button type="submit" class="btn btn--pill btn--block">Submit</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <a class="logo logo--footer" href="index.html" aria-label="Marlowby home">MARL<svg class="logo__pin" viewBox="0 0 24 30" aria-hidden="true"><path d="M12 0C5.4 0 0 5.2 0 11.7 0 20 12 30 12 30s12-10 12-18.3C24 5.2 18.6 0 12 0Zm0 16.5a4.8 4.8 0 1 1 0-9.6 4.8 4.8 0 0 1 0 9.6Z"/></svg>WBY</a>
+      <address>
+        <strong>Marlowby</strong>
+        <span>1500 S Main St, Crown Point, IN 46307</span>
+        <span>Email: <a href="mailto:marlowby@gmail.com">marlowby@gmail.com</a></span>
+      </address>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
